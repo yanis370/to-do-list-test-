@@ -1,0 +1,53 @@
+body {
+    font-family: 'Avenir', Helvetica, Arial, sans-serif;
+    background-color: #b49ab0;
+    margin: 0;
+    
+}
+
+#container {
+    width: 700px;
+    margin : 50px auto;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 30px ;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#taskform {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+input{
+    padding: 12px;
+    border: 1px solid #757575;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#btnsubmit {
+    padding: 8px 16px;
+    background-color: #d43de2;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    
+}
+#btnsubmit:hover {
+    background-color: #943294;
+}
+
+h1 {
+    text-align: center;
+    color: #333333;
+    font-size: 70px;
+    margin-bottom: 20px;
+    font-weight: 1000;
+}
